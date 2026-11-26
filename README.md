@@ -3,7 +3,7 @@
 **Data Science Student at BINUS University** — Jakarta, Indonesia  
 Building end-to-end data pipelines, analytics layers, and practical AI/ML systems.
 
-
+> [!TIP]
 > **🌐 Explore my full interactive portfolio:** [**jereldavin-portfolio.vercel.app →**](https://jereldavin-portfolio.vercel.app/)  
 
 
