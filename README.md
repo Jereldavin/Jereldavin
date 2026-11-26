@@ -7,8 +7,8 @@ Building end-to-end data pipelines, analytics layers, and practical AI/ML system
 > **🌐 Explore my full interactive portfolio:** [**jereldavin-portfolio.vercel.app →**](https://jereldavin-portfolio.vercel.app/)  
 
 
-[![CV](https://img.shields.io/badge/CV%20/%20Resume-2563EB?style=flat-square&logo=googledocs&logoColor=white)](https://bit.ly/47saekJ)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
+[![CV](https://img.shields.io/badge/CV%20/%20Resume-2563EB?style=flat-square&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1V5uKs2kt6bi_Ol9EcShfcEPP6srlqRmO/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jereldavin)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Jereldavinigvander@gmail.com)
 
 ---
@@ -53,7 +53,7 @@ I work across **data engineering, analytics, machine learning and AI(LLM)**—ta
 
 ---
 
-### Certifications
+### Certifications & Learnings
 
 - **Associate Data Engineer** — DataCamp
 - **dbt Fundamentals** — dbt Labs
