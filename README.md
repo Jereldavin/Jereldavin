@@ -1,6 +1,6 @@
 # Jereldavin Igvander
 
-**Data Science Student at BINUS University** — Jakarta, Indonesia  
+**Data Science Student at BINUS University** Jakarta, Indonesia  
 Building end-to-end data pipelines, analytics layers, and practical AI/ML systems.
 
 > [!TIP]
@@ -15,7 +15,7 @@ Building end-to-end data pipelines, analytics layers, and practical AI/ML system
 
 ### What I Do
 
-I work across **data engineering, analytics, machine learning and AI(LLM)**—taking raw data and turning it into reliable pipelines, data marts, dashboard and ml models people can actually use. Lately, I've been spending most of my time on ETL/ELT orchestration, data modeling, data quality gating, and building LLM/RAG workflows.
+I work across **data engineering, analytics, machine learning and AI(LLM)** taking raw data and turning it into reliable pipelines, data marts, dashboard and ml models people can actually use. Lately, I've been spending most of my time on ETL/ELT orchestration, data modeling, data quality gating, and building LLM/RAG workflows.
 
 ---
 
