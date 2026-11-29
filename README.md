@@ -22,7 +22,7 @@ I work across **data engineering, analytics, machine learning and AI(LLM)** taki
 ### Selected Work
 
 #### Data Engineering & Pipelines
-- **Olist E-Commerce Pipeline (Airflow · PostgreSQL · Metabase)**  
+- **[Olist E-Commerce Medallion Pipeline](https://github.com/Jereldavin/Ollist-Airflow-Pipeline)**  
   orchestrated Airflow pipeline on ~100K Brazilian e-commerce orders (2016–2018). Ingests raw CSVs into PostgreSQL, transforms them into daily revenue and delivery performance tables, gates every run with data quality checks, and feeds a Metabase dashboard.
 - **Airflow E-Commerce Medallion Architecture**  
   Bronze → Silver → Gold medallion pipeline in Apache Airflow with automated data quality checks enforced at every layer.
