@@ -30,7 +30,7 @@ I work across **data engineering, analytics, machine learning and AI(LLM)** taki
   Airflow ETL workflow for ingesting, cleaning, and loading NYC Taxi trip data.
 
 #### AI, Machine Learning & Deep Learning
-- **Crypto News Archive RAG QA**  
+- **[Crypto News Archive RAG QA](https://www.kaggle.com/code/jereldavinigvander/crypto-archive-rag)**  
   Retrieval-Augmented Generation (RAG) question-answering application built on a Telegram crypto-news archive using LangChain, ChromaDB
 - **[Term Deposit Subscription Prediction](https://github.com/Jereldavin/Term-Deposit-Subscription-Prediction)**  
   Supervised classification pipeline predicting customer term deposit subscriptions using scikit-learn.
