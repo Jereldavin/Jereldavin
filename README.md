@@ -1,4 +1,4 @@
-# Jereldavin Igvander
+# Jereldavin Igvander- Portfolio LINK : [**jereldavin-portfolio.vercel.app →**](https://jereldavin-portfolio.vercel.app/) 
 
 **Data Science Student at BINUS University** Jakarta, Indonesia  
 Building end-to-end data pipelines, analytics layers, and practical AI/ML systems.
