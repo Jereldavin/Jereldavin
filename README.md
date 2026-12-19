@@ -1,61 +1,73 @@
-# Jereldavin Igvander- Portfolio LINK : [**jereldavin-portfolio.vercel.app →**](https://jereldavin-portfolio.vercel.app/) 
+# Jereldavin Igvander
 
-**Data Science Student at BINUS University** Jakarta, Indonesia  
-Building end-to-end data pipelines, analytics layers, and practical AI/ML systems.
+**Data Science Student at BINUS University (GPA 3.44 / 4.00)** · Jakarta, Indonesia  
+Building end-to-end **ETL/ELT data pipelines**, **Business Intelligence (BI) dashboards**, and **Machine Learning & LLM/RAG** projects.
 
 > [!TIP]
-> **🌐 Explore my full interactive portfolio:** [**jereldavin-portfolio.vercel.app →**](https://jereldavin-portfolio.vercel.app/)  
+> **Internship Availability (Feb 2027 – Jan 2028 · 12 Months · Onsite / Hybrid / Remote):** Seeking internships in **Data Engineering**, **Data Analytics / Business Intelligence**, **Data Science**, or **AI / Machine Learning**.  
+> **Explore my interactive portfolio:** [**jereldavin-portfolio.vercel.app →**](https://jereldavin-portfolio.vercel.app/)
 
-
-[![CV](https://img.shields.io/badge/CV%20/%20Resume-2563EB?style=flat-square&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1V5uKs2kt6bi_Ol9EcShfcEPP6srlqRmO/view?usp=sharing)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jereldavin)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Jereldavinigvander@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://jereldavin-portfolio.vercel.app/) [![CV](https://img.shields.io/badge/CV%20%2F%20Resume-2563EB?style=flat-square&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1V5uKs2kt6bi_Ol9EcShfcEPP6srlqRmO/view?usp=sharing) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jereldavin) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Jereldavinigvander@gmail.com)
 
 ---
 
-### What I Do
+### Core Focus
 
-I work across **data engineering, analytics, machine learning and AI(LLM)** taking raw data and turning it into reliable pipelines, data marts, dashboard and ml models people can actually use. Lately, I've been spending most of my time on ETL/ELT orchestration, data modeling, data quality gating, and building LLM/RAG workflows.
-
----
-
-### Selected Work
-
-#### Data Engineering & Pipelines
-- **[Olist E-Commerce Medallion Pipeline](https://github.com/Jereldavin/Ollist-Airflow-Pipeline)**  
-  orchestrated Airflow pipeline on ~100K Brazilian e-commerce orders (2016–2018). Ingests raw CSVs into PostgreSQL, transforms them into daily revenue and delivery performance tables, gates every run with data quality checks, and feeds a Metabase dashboard.
-- **Airflow E-Commerce Medallion Architecture**  
-  Bronze → Silver → Gold medallion pipeline in Apache Airflow with automated data quality checks enforced at every layer.
-- **[NYC Taxi ETL with Airflow](https://github.com/Jereldavin/NYC-ETL-Airflow)**  
-  Airflow ETL workflow for ingesting, cleaning, and loading NYC Taxi trip data.
-
-#### AI, Machine Learning & Deep Learning
-- **[Crypto News Archive RAG QA](https://www.kaggle.com/code/jereldavinigvander/crypto-archive-rag)**  
-  Retrieval-Augmented Generation (RAG) question-answering application built on a Telegram crypto-news archive using LangChain, ChromaDB
-- **[Term Deposit Subscription Prediction](https://github.com/Jereldavin/Term-Deposit-Subscription-Prediction)**  
-  Supervised classification pipeline predicting customer term deposit subscriptions using scikit-learn.
-- **[Disaster Image Classification](https://github.com/Jereldavin/Disaster-Classification)**  
-  Image classification model built with TensorFlow and Keras to categorize disaster imagery.
+- **Data Engineering & Pipelines:** Building automated **ETL / ELT** pipelines from REST APIs and CSV/relational sources into **Data Warehouses** and **Data Marts** (**Medallion Architecture**, **Kimball Star Schema**) using **Apache Airflow** and **dbt**, gated by automated **data quality & reconciliation tests**.
+- **Data Analytics & Business Intelligence (BI):** Performing **data cleaning**, **exploratory data analysis (EDA)**, **data validation**, and **KPI monitoring**, and building interactive **Power BI (DAX, Star Schema modeling)**, **Metabase**, and **Microsoft Excel** reports and dashboards backed by structured analytical tables.
+- **Data Science, Machine Learning & AI:** Developing end-to-end ML and **Generative AI** workflows covering **data preprocessing**, **feature engineering**, **predictive modeling** (classification & imbalanced learning), **hyperparameter tuning**, **model evaluation**, **Computer Vision (CNN / transfer learning)**, **LLM / RAG** pipelines, and interactive **Streamlit** model deployment.
 
 ---
 
-### Stack
+### Selected Projects
 
-| Area | Tools & Technologies |
+#### Data Engineering, Warehousing & Business Intelligence
+
+- **[Stripe Incremental ELT Pipeline](https://github.com/Jereldavin/stripe-elt-pipeline)**  
+  Built a self-hosted **ELT** pipeline ingesting **Stripe REST JSON API** (or offline Stripe-schema JSON) via `dlt` into **DuckDB**, orchestrated with **Apache Airflow + Astronomer Cosmos** and modeled in **dbt** (Bronze → Silver → Gold Star Schema). Implemented hybrid incremental ingestion, 7-day late-arriving refund merge logic, **31 automated data quality & financial reconciliation tests** (`net = gross - fee - refund`, `ARR = 12 * MRR`, MRR waterfall parity), Parquet/CSV export, and an optional Power BI Service REST API refresh script.
+- **[Olist E-Commerce Medallion Pipeline](https://github.com/Jereldavin/Olist-Airflow-Pipeline)**  
+  Built an **Apache Airflow 3.4**, **PostgreSQL 16**, and **Docker** Medallion pipeline on ~100K Brazilian e-commerce orders (9 datasets). Ingests raw CSVs via native PostgreSQL `COPY`, runs atomic Bronze → Silver → Gold SQL transformations, enforces automated **SQL data quality checks** (`SQLCheckOperator`, `SQLColumnCheckOperator`, `SQLTableCheckOperator`), and feeds downstream **Metabase** and **Power BI** dashboards.
+- **[Olist E-Commerce Executive Dashboard (Power BI)](https://github.com/Jereldavin/Ollist-powerbi-dashboard)**  
+  Built an interactive **Power BI** dashboard over the Olist Gold tables (`daily_revenue`, `delivery_performance`, `category_performance`, `customer_reviews`) using a **Star Schema semantic model** (`Date` dimension + **DAX** `_Measures`) for **KPI monitoring** (Total Revenue, Total Orders, AOV, On-Time Delivery %, Avg Review Score), Top-7 category revenue, and review score vs. delivery status analysis.
+- **[Databricks CDC Lakehouse (DLT & SCD Type 2)](https://github.com/Jereldavin/cdc-lakehouse)**  
+  Exploratory **Databricks Delta Live Tables (DLT)** and Unity Catalog pipeline ingesting Debezium CDC JSON files with Auto Loader schema evolution, tracking customer history via **SCD Type 1 & SCD Type 2** (`APPLY CHANGES INTO`), and serving point-in-time Gold **data marts** alongside a Lakeview dashboard.
+- **[Czech Banking Data Modeling (dbt)](https://github.com/Jereldavin/dbt-czech-bank)**  
+  Modeled legacy PKDD'99 banking tables in **dbt** into a **Kimball Star Schema** (`dim_customers`, `dim_accounts`, `fact_transactions`, `fact_loans`), resolving client–account fan-outs with ephemeral intermediate models, MD5 surrogate keys, an incremental merge `fact_transactions` table, and automated schema/referential integrity tests.
+
+#### AI, LLMs, Machine Learning & Data Science
+
+- **[Crypto News Archive RAG QA (LLM / Generative AI)](https://www.kaggle.com/code/jereldavinigvander/crypto-archive-rag)**  
+  Built a **Retrieval-Augmented Generation (RAG)** question-answering pipeline over a 1,270-post Telegram crypto-news archive (38 channels) using **LangChain**, **ChromaDB**, MiniLM embeddings, and **Qwen2.5-3B**, enforcing source citations, out-of-context refusal, and **LLM-as-a-Judge** evaluation.
+- **[Credit Score Classification & Live App](https://github.com/Jereldavin/creditlocal)** · [Live Streamlit Demo](https://creditlocal-bq7n6692srwyee6d9mkzxg.streamlit.app/)  
+  Built a modular OOP **Scikit-learn** classification pipeline featuring regex **data cleaning**, outlier masking, **PII column removal**, and **MLflow** experiment tracking (`Logistic Regression`, `Random Forest`, `Gradient Boosting`), deployed as a live interactive app on **Streamlit Community Cloud**.
+- **[Bank Term Deposit Subscription Prediction](https://github.com/Jereldavin/Term-Deposit-Subscription-Prediction)**  
+  Built an imbalanced **predictive modeling** pipeline on 41,188 banking marketing records (11.3% subscribe) with **EDA**, **feature engineering**, leakage-free in-fold **SMOTE** resampling, and 3-fold Stratified `GridSearchCV` **hyperparameter tuning** in **Scikit-learn** and **XGBoost**; champion Random Forest + SMOTE reached **0.7531 test ROC-AUC**, **0.5201 F1**, and **2.8x** lead capture over baseline.
+- **[Real-Time Rain Prediction (PySpark MLlib)](https://github.com/Jereldavin/Real-Time-Rain-Prediction)**  
+  Built a **PySpark** classification pipeline ingesting live Jakarta weather data from **Open-Meteo** and **MET Norway REST APIs**, assembling features with `VectorAssembler`, and evaluating a **PySpark MLlib** Logistic Regression model (**0.883 test ROC-AUC**).
+- **[Disaster Image Classification (Computer Vision)](https://github.com/Jereldavin/Disaster-Classification)**  
+  Conducted a comparative **Deep Learning / Computer Vision** study in **TensorFlow / Keras** evaluating a custom CNN baseline against **MobileNetV2** transfer learning (<2.5M parameters) with data augmentation across 4 disaster image categories (**~88% test accuracy**).
+
+---
+
+### Technical Skills
+
+| Category | Skills & Technologies |
 | :--- | :--- |
-| **Core** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Data Engineering & Analytics** | ![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![ETL](https://img.shields.io/badge/ETL%20%26%20Data%20Pipelines-4A5568?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) | 
-| **Architecture & Concepts** | ![Data Modeling](https://img.shields.io/badge/Data%20Modeling-1E3A8A?style=flat-square) ![Medallion](https://img.shields.io/badge/Medallion%20Architecture-2D3748?style=flat-square) ![Kimball](https://img.shields.io/badge/Kimball%20Architecture-334155?style=flat-square) ![Star Schema](https://img.shields.io/badge/Star%20Schema-475569?style=flat-square) |
-| **Machine Learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Data Analysis](https://img.shields.io/badge/Data%20Analysis%20%26%20Viz-2B6CB0?style=flat-square) |
-| **AI & LLMs** | ![RAG](https://img.shields.io/badge/RAG-6B46C1?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) |
-| **Infra & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![9router](https://img.shields.io/badge/9router-334155?style=flat-square) ![Nous Hermes](https://img.shields.io/badge/Nous%20Hermes-1E293B?style=flat-square) |
+| **Languages** | Python, SQL, R |
+| **Data Engineering & Concepts** | Apache Airflow, dbt, PySpark, ETL / ELT, Data Pipelines, Data Warehousing, Data Marts, Medallion Architecture (Bronze / Silver / Gold), Kimball Dimensional Modeling, Star Schema, Incremental Modeling, Data Quality Testing & Reconciliation, Pipeline Automation |
+| **Databases** | PostgreSQL, DuckDB, MySQL |
+| **Analytics & Business Intelligence** | Power BI (DAX, Star Schema Data Modeling), Metabase, Microsoft Excel (Pivot Tables, Formulas), Pandas, NumPy, Matplotlib, Exploratory Data Analysis (EDA), Data Cleaning, Data Validation, KPI Monitoring, Data Visualization, Interactive Dashboards |
+| **Machine Learning, Deep Learning & AI** | Machine Learning, Deep Learning, Generative AI (LLM / RAG), Computer Vision (Image Classification, CNN, Transfer Learning), Scikit-learn, TensorFlow, Keras, XGBoost, LangChain, ChromaDB, Data Preprocessing, Feature Engineering, Predictive Modeling, Hyperparameter Tuning, Model Evaluation, MLflow |
+| **Tools & Deployment** | Docker, Git, GitHub, Streamlit, REST API Integration, Model Deployment, Technical Documentation |
 
 ---
 
-### Certifications & Learnings
+### Education & Certifications
 
+- **B.Sc. in Data Science**, Bina Nusantara (BINUS) University — Jakarta, Indonesia *(2024 – 2028 · GPA: 3.44 / 4.00)*
 - **Associate Data Engineer** — DataCamp
 - **dbt Fundamentals** — dbt Labs
 - **Databricks Fundamentals** — Databricks
-- **Introduction to Data Engineering in Google Cloud** — Google Cloud
+- **SQL (Intermediate)** — HackerRank
+- **Python (Basic)** — HackerRank
+- **Introduction to Data Engineering in Google Cloud (GCP)** — Google Cloud
